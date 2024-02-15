@@ -32,3 +32,4 @@ Then run:
 > run the program using something like [`screen`](https://www.gnu.org/software/screen/) to make it run in the background.
 
 - once it's running, the server will listen on `0.0.0.0` port `58532`.
+- Sample [`screen`](https://www.gnu.org/software/screen/) command: `screen -S sfh-mirror ./target/release/sfh-mirror`
