@@ -1,8 +1,15 @@
+# Setup
+> [!caution]
+> Please **do not** self host this unless you *really* need to.
+> The initial sync downloads about ~8GB at the time of writing this, which can cause issues and downtime for SFH.
+> **This is the whole reason this project exists.**
+> Thank you for understanding.
+
 ### Requirements
 - The Rust toolchain
 - `sqlx`: install using `cargo install sqlx-cli`
 
-### Setup
+### Initial Setup
 Before you can build the project, you have to create the database. *You only need to do this **once***:
 
 Copy `.env.example` to `.env` and adjust the values to your needs.
