@@ -79,7 +79,7 @@ To actually get the songs in the correct directory, you could run `ln -s directo
 - certbot or similair (Optional, but recommended)
 
 ### Arch linux
-`pacman -S apache`
+`pacman -S apache certbot certbot-nginx`
 ### Ubuntu / Debian
 `apt install apache2 certbot python3-certbot-apache`
 ### Other distros (Documentation needed)
