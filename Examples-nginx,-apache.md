@@ -17,7 +17,7 @@ This Example will show you both, how to serve the songs publicly and how to host
 ### Other distros (Documentation needed)
 
 
-## Example config:
+## Example config
 > [!note]
 > I personally use /srv/sfh/songs to store and serve the songs, but this can be changed to any directory you like.
 
@@ -85,6 +85,6 @@ To actually get the songs in the correct directory, you could run `ln -s directo
 ### Other distros (Documentation needed)
 
 
-## Example config:
+## Example config
 > [!note]
 > Still has to be documented, since I ([@PassiHD2004](https://github.com/PassiHD2004)) am not very experienced with apache!
